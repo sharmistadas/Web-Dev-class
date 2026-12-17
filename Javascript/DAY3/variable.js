@@ -56,9 +56,11 @@ console.log(y);//ud
 //const z//se 
 //console.log(z);//se 
 
+
 //intia
 x=2 
 console.log(x);//2
+
 
 y=3
 console.log(y);//3 
