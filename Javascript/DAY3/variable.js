@@ -4,7 +4,9 @@ console.log(a); //ud
 var a=10
 console.log(a);
 
+
 console.log(b);//re
+
 
 let b=20
 console.log(b);
