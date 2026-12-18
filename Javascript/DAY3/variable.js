@@ -3,8 +3,6 @@
 console.log(a); //ud
 var a=10
 console.log(a);
-
-
 console.log(b);//re
 
 
@@ -48,6 +46,7 @@ console.log(s);
 //const u=41//se
 //console.log(u)//se 
 
+
 //dec 
 var x
 console.log(x);//ud
@@ -62,6 +61,7 @@ console.log(y);//ud
 //intia
 x=2 
 console.log(x);//2
+
 
 
 y=3
