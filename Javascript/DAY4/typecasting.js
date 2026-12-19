@@ -15,3 +15,6 @@ console.log(8 * true + 5 * a - "5" + true); // 54
 // console.log(58 - "5" + true);
 // console.log(53 + true);
 
+console.log(true*false-"false"+9*5-false);//NaN
+
+
