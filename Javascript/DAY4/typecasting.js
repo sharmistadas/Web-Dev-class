@@ -18,3 +18,16 @@ console.log(8 * true + 5 * a - "5" + true); // 54
 console.log(true*false-"false"+9*5-false);//NaN
 
 
+
+// explicit typecasting
+let x = 10, y = "20";
+
+console.log(x + y); // 1020
+console.log(x + Number(y)); // 30
+console.log(String(x) + Number(y)); // 1020
+console.log(Boolean(x) + Number(y)); // 21
+console.log(String(20) + true * Boolean(50) - false); // 201
+console.log("201" - false); // 201
+console.log(Number("20") * Number("hi")); // NaN
+
+
