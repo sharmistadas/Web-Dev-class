@@ -32,6 +32,7 @@ while(j<=5){
     j++
     
 }
+
 let k=3
 while(k<=7)
 {
@@ -40,6 +41,7 @@ while(k<=7)
     
 }
 console.log("he");
+
 
 
 //do while 
