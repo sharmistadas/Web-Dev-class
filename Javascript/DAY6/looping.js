@@ -1,10 +1,8 @@
 for(let i=1;i<=5;i++){
-    console.log("hello");
-    
+    console.log("hello");    
 }
 for(let i=1;i<=5;i++){
-    console.log("hello "+i);
-    
+    console.log("hello "+i);   
 }
 let s=""
 for(let i=1;i<=5;i++){
@@ -32,7 +30,6 @@ while(j<=5){
     j++
     
 }
-
 let k=3
 while(k<=7)
 {
@@ -41,7 +38,6 @@ while(k<=7)
     
 }
 console.log("he");
-
 
 
 //do while 
